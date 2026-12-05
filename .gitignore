@@ -1,0 +1,34 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Node
+node_modules/
+dist/
+.vite/
+
+# Environment & Secrets
+.env
+.env.local
+.env.*.local
+
+# Databases & Local Data
+*.db
+*.sqlite3
+data/
+
+# macOS
+.DS_Store
+
+# User test samples (real photos/videos must not be tracked in git)
+test_samples/*
+!test_samples/.gitkeep
+
+# Runtime logs and process tracking
+*.log
+*.pid
+.acervo.pid
+debug_*.txt

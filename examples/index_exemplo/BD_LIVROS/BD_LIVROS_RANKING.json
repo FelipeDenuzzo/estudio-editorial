@@ -1,0 +1,29 @@
+{
+  "updated_at": "2026-12-05T08:20:00",
+  "rankings": {
+    "clareza emocional::como lidar com o que nao esta sob meu controle": {
+      "macro_theme": "CLAREZA_EMOCIONAL",
+      "subtema": "Como lidar com o que não está sob meu controle",
+      "livros": [
+        {"numero": 1, "nota": 1, "motivo": "Trata diretamente da dicotomia do controle e da cidadela interior."},
+        {"numero": 2, "nota": 2, "motivo": "Mostra como o sofrimento antecipado amplifica o que não controlamos."}
+      ]
+    },
+    "clareza emocional::por que adiamos o que realmente importa": {
+      "macro_theme": "CLAREZA_EMOCIONAL",
+      "subtema": "Por que adiamos o que realmente importa",
+      "livros": [
+        {"numero": 2, "nota": 1, "motivo": "Aborda diretamente o adiamento da vida e a brevidade do tempo."},
+        {"numero": 1, "nota": 2, "motivo": "Reforça a importância de agir com clareza no momento presente."}
+      ]
+    },
+    "clareza emocional::como manter a calma em dias dificeis": {
+      "macro_theme": "CLAREZA_EMOCIONAL",
+      "subtema": "Como manter a calma em dias difíceis",
+      "livros": [
+        {"numero": 1, "nota": 1, "motivo": "Traz práticas reais de serenidade em meio a pressões extremas."},
+        {"numero": 2, "nota": 1, "motivo": "Ajuda a separar fatos reais de cenários catastróficos da mente."}
+      ]
+    }
+  }
+}

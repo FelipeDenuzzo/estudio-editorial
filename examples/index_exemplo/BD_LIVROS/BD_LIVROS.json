@@ -1,0 +1,46 @@
+{
+  "nome": "BD Livros — Exemplo Open Source (Domínio Público)",
+  "total_livros": 2,
+  "notebooklm_url": "https://notebooklm.google.com/",
+  "temas_editoriais": [
+    "Clareza Emocional"
+  ],
+  "livros": [
+    {
+      "numero": 1,
+      "pdf_original": "meditacoes_marco_aurelio_dominio_publico.pdf",
+      "titulo": "Meditações — Marco Aurélio (Domínio Público)",
+      "md_local": "fichas/01_meditacoes_marco_aurelio.md",
+      "temas_c2": [
+        "Clareza Emocional"
+      ],
+      "temas_c3": [
+        "Clareza Emocional"
+      ],
+      "temas_conectados": [
+        "Clareza Emocional"
+      ],
+      "ganchos_por_tema": {
+        "Clareza Emocional": "Você não está cansado dos problemas; está cansado de tentar controlar o que nunca dependeu de você."
+      }
+    },
+    {
+      "numero": 2,
+      "pdf_original": "cartas_a_lucilio_seneca_dominio_publico.pdf",
+      "titulo": "Cartas a Lucílio — Sêneca (Domínio Público)",
+      "md_local": "fichas/02_cartas_a_lucilio_seneca.md",
+      "temas_c2": [
+        "Clareza Emocional"
+      ],
+      "temas_c3": [
+        "Clareza Emocional"
+      ],
+      "temas_conectados": [
+        "Clareza Emocional"
+      ],
+      "ganchos_por_tema": {
+        "Clareza Emocional": "Você não tem falta de tempo — tem excesso de adiamento."
+      }
+    }
+  ]
+}
